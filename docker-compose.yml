@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  forecaster:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      platforms:
+        - linux/arm64
+        - linux/amd64
+    image: llm-load-forecaster:latest
+    container_name: llm-forecaster
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results
+    command: >
+      --models chronos sarima prophet naive-seasonal
+      --horizon 24
+      --context-length 168

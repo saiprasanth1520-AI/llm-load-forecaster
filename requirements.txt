@@ -1,0 +1,87 @@
+# =============================================================================
+# LLM-Based Load Forecasting - Requirements
+# =============================================================================
+
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# =============================================================================
+# LLM-BASED FOUNDATION MODELS
+# =============================================================================
+
+# Amazon Chronos
+chronos-forecasting>=1.0.0
+
+# PyTorch and Transformers (for all foundation models)
+torch>=2.0.0
+transformers>=4.35.0
+
+# Salesforce Moirai / uni2ts
+einops>=0.7.0
+huggingface_hub>=0.19.0
+
+# Google TimesFM (optional, may require manual setup)
+# pip install timesfm
+# Or from source: pip install git+https://github.com/google-research/timesfm.git
+# Models: google/timesfm-1.0-200m, google/timesfm-2.0-200m
+
+# =============================================================================
+# API-BASED MODELS
+# =============================================================================
+
+# OpenAI (for LLMTime and prompting approaches)
+openai>=1.0.0
+
+# Anthropic (for Claude models)
+anthropic>=0.18.0
+
+# Google Gemini
+google-generativeai>=0.3.0
+
+# Groq (for LLaMA 4 models - ultra fast inference)
+groq>=0.4.0
+
+# Nixtla TimeGPT
+nixtla>=0.5.0
+
+# =============================================================================
+# STATISTICAL BASELINES
+# =============================================================================
+
+# SARIMA
+statsmodels>=0.14.0
+pmdarima>=2.0.0
+
+# Facebook Prophet
+prophet>=1.1.0
+
+# =============================================================================
+# UTILITIES
+# =============================================================================
+
+# GluonTS (for probabilistic forecasting)
+gluonts>=0.14.0
+lightning>=2.0.0
+
+# Environment and utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+joblib>=1.3.0
+
+# =============================================================================
+# OPTIONAL (for extended functionality)
+# =============================================================================
+
+# For Lag-LLaMA
+# Install from: pip install git+https://github.com/time-series-foundation-models/lag-llama.git
+
+# For uni2ts / Moirai
+# Install from: pip install git+https://github.com/SalesforceAIResearch/uni2ts.git
+
+# For IBM Tiny Time Mixers (TTM)
+# Install from: pip install git+https://github.com/ibm-granite/granite-tsfm.git
+# Or: pip install tsfm_public
